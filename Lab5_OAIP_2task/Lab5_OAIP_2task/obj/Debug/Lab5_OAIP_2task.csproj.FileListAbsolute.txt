@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\bin\Debug\Lab5_OAIP_2task.exe.config
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\bin\Debug\Lab5_OAIP_2task.exe
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\bin\Debug\Lab5_OAIP_2task.pdb
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\obj\Debug\Lab5_OAIP_2task.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\obj\Debug\Lab5_OAIP_2task.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\obj\Debug\Lab5_OAIP_2task.exe
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\obj\Debug\Lab5_OAIP_2task.pdb
+C:\Users\USER\source\repos\Lab5_OAIP_2task\Lab5_OAIP_2task\obj\Debug\Lab5_OAIP_2task.exe.config
